@@ -1,0 +1,6 @@
+{
+  "name": "Hệ Thống Quản Lý Hợp Đồng & Thanh Toán QCQS",
+  "description": "Nền tảng quản trị hợp đồng xây dựng, tiến độ 8 mốc nghiệm thu, thanh quyết toán và nhật ký hiện trường Ban Chỉ Huy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
